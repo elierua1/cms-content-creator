@@ -1,0 +1,5 @@
+{
+  "name": "CMS Package Creator",
+  "description": "Convert folders of assets into Salesforce CMS import packages.",
+  "requestFramePermissions": []
+}
